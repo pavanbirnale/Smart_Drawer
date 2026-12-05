@@ -1,0 +1,10 @@
+09:05:46 **** Incremental Build of configuration Debug for project Smart Drawer 01.12.2026 ****
+make -j12 all 
+arm-none-eabi-size   Smart\ Drawer\ 01.12.2026.elf 
+   text	   data	    bss	    dec	    hex	filename
+  32960	    120	  11304	  44384	   ad60	Smart Drawer 01.12.2026.elf
+Finished building: default.size.stdout
+ 
+
+09:05:46 Build Finished. 0 errors, 0 warnings. (took 498ms)
+

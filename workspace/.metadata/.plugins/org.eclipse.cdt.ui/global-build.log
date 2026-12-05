@@ -1,0 +1,21 @@
+09:05:23 **** Incremental Build of configuration Debug for project Smart Drawer 01.12.2026 ****
+make -j12 all 
+arm-none-eabi-gcc "../Core/Src/usart.c" -mcpu=cortex-m3 -std=gnu11 -g3 -DDEBUG '-DMBEDTLS_CONFIG_FILE="mbedtls/mbedtls_config.h"' -DUSE_HAL_DRIVER -DSTM32F103xB -c -I"C:/Users/PAWAN/Downloads/Smart_Drawer_USART2_Debug_I2C_Fix/Smart Drawer/Middlewares/mbedtls/include" -I../Core/Inc -I../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I../Drivers/STM32F1xx_HAL_Driver/Inc -I../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I../Drivers/CMSIS/Include -I"C:/Users/PAWAN/Downloads/Smart_Drawer_USART2_Debug_I2C_Fix/Smart Drawer/Middlewares/mbedtls/library" -Os -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/usart.d" -MT"Core/Src/usart.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/usart.o"
+arm-none-eabi-gcc -o "Smart Drawer 01.12.2026.elf" @"objects.list"   -mcpu=cortex-m3 -T"C:\Users\PAWAN\Downloads\Smart_Drawer_USART2_Debug_I2C_Fix\Smart Drawer\STM32F103C8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Smart Drawer 01.12.2026.map" -Wl,--gc-sections -static --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Smart Drawer 01.12.2026.elf
+ 
+arm-none-eabi-size   Smart\ Drawer\ 01.12.2026.elf 
+arm-none-eabi-objdump -h -S  Smart\ Drawer\ 01.12.2026.elf  > "Smart Drawer 01.12.2026.list"
+   text	   data	    bss	    dec	    hex	filename
+  32960	    120	  11304	  44384	   ad60	Smart Drawer 01.12.2026.elf
+Finished building: default.size.stdout
+ 
+Finished building: Smart Drawer 01.12.2026.list
+ 
+09:05:46 **** Incremental Build of configuration Debug for project Smart Drawer 01.12.2026 ****
+make -j12 all 
+arm-none-eabi-size   Smart\ Drawer\ 01.12.2026.elf 
+   text	   data	    bss	    dec	    hex	filename
+  32960	    120	  11304	  44384	   ad60	Smart Drawer 01.12.2026.elf
+Finished building: default.size.stdout
+ 
